@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>فردانا | جامعه یادگیری</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="community.css">
+</head>
+
+<body>
+
+    <header class="header">
+
+        <a href="Untitled-1.html" class="logo">فردانا</a>
+
+        <nav class="nav">
+            <a href="Untitled-1.html">خانه</a>
+            <a href="courses.html">دوره‌ها</a>
+            <a href="aboutme.html">درباره ما</a>
+        </nav>
+
+    </header>
+
+    <main class="community-container">
+
+        <section class="community-heading">
+            <h1>جامعه یادگیری</h1>
+            <p>اینجا یادگیری با ارتباط و گفت‌وگو ادامه پیدا می‌کند.</p>
+        </section>
+
+        <section class="chat-container">
+
+            <aside class="users-panel">
+
+                <h2>اعضای جامعه</h2>
+
+                <div class="users-list" id="users-list"></div>
+
+            </aside>
+
+            <section class="chat-panel">
+
+                <div class="chat-header">
+
+                    <div class="user-avatar" id="chat-avatar">F</div>
+
+                    <div>
+                        <h3 id="chat-title">به جامعه یادگیری خوش آمدی</h3>
+                        <p id="chat-status">یک نفر را برای گفت‌وگو انتخاب کن</p>
+                    </div>
+
+                </div>
+
+                <div class="messages" id="messages">
+
+                    <div class="empty-chat">
+                        <span>💬</span>
+                        <h3>گفت‌وگو را شروع کن!</h3>
+                        <p>از فهرست اعضا یک نفر را انتخاب کن.</p>
+                    </div>
+
+                </div>
+
+                <form class="message-form" id="message-form">
+
+                    <input
+                        type="text"
+                        id="message-input"
+                        placeholder="پیامت را بنویس..."
+                        autocomplete="off"
+                        disabled
+                    >
+
+                    <button type="submit" id="send-button" disabled>
+                        ارسال
+                    </button>
+
+                </form>
+
+            </section>
+
+        </section>
+
+    </main>
+
+    <script src="community.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,266 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>آزمون‌ها | فردانا</title>
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="exams.css">
+    <script src="exams.js" defer></script>
+</head>
+<body>
+
+    <header class="header">
+        <a href="Untitled-1.html" class="logo">فردانا</a>
+
+        <nav class="navigation">
+            <a href="Untitled-1.html">خانه</a>
+            <a href="courses.html">دوره‌ها</a>
+            <a href="aboutme.html">درباره ما</a>
+        </nav>
+
+        <a href="register1.html" class="header-button">عضویت</a>
+    </header>
+
+    <main>
+        <section class="exam-hero">
+            <div class="hero-content">
+                <span class="hero-label">FARDANA LEARNING CENTER</span>
+                <h1>دانشت را <span>به چالش بکش!</span></h1>
+                <p>با آزمون‌های فردانا یاد بگیر، تمرین کن و پیشرفت خودت را بسنج.</p>
+                <button id="start-button" class="primary-button">مشاهده آزمون‌ها</button>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-circle">
+                    <div class="visual-inner">
+                        <span class="visual-icon">✦</span>
+                        <strong>آزمون</strong>
+                        <span>یادگیری و پیشرفت</span>
+                    </div>
+                </div>
+                <div class="floating-note note-one">۸ آزمون متنوع</div>
+                <div class="floating-note note-two">یادگیری و پیشرفت</div>
+            </div>
+        </section>
+
+        <section class="special-exams">
+            <div class="section-heading">
+                <span>تجربه متفاوت</span>
+                <h2>آزمون‌های ویژه</h2>
+                <p>برای شروع، یکی از تجربه‌های ویژه فردانا را انتخاب کن.</p>
+            </div>
+
+            <div class="special-grid">
+                <article class="special-card daily-card">
+                    <div class="special-icon">☀</div>
+                    <div>
+                        <h3>آزمون روزانه</h3>
+                        <p>هر روز یک تجربه تازه برای سنجش دانش تو.</p>
+                        <button id="daily-exam-button" class="special-button">شروع آزمون روزانه</button>
+                    </div>
+                </article>
+
+                <article class="special-card comprehensive-card">
+                    <div class="special-icon">✧</div>
+                    <div>
+                        <h3>آزمون جامع</h3>
+                        <p>دانشت را در موضوعات مختلف به چالش بکش.</p>
+                        <button id="comprehensive-exam-button" class="special-button">شروع آزمون جامع</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <section class="exam-section" id="exam-list">
+            <div class="section-heading">
+                <span>مسیر یادگیری تو</span>
+                <h2>کتابخانه آزمون‌ها</h2>
+                <p>موضوع مورد علاقه‌ات را انتخاب کن و مهارتت را بسنج.</p>
+            </div>
+
+            <div class="exam-tools">
+                <div class="search-box">
+                    <span>⌕</span>
+                    <input type="search" id="exam-search" placeholder="جست‌وجوی آزمون مورد نظر...">
+                </div>
+
+                <select id="category-filter">
+                    <option value="all">همه دسته‌بندی‌ها</option>
+                    <option value="web">طراحی وب</option>
+                    <option value="programming">برنامه‌نویسی</option>
+                    <option value="graphic">گرافیک</option>
+                    <option value="computer">کامپیوتر</option>
+                    <option value="mind">هوش و منطق</option>
+                </select>
+
+                <select id="difficulty-filter">
+                    <option value="all">همه سطح‌ها</option>
+                    <option value="easy">آسان</option>
+                    <option value="medium">متوسط</option>
+                    <option value="hard">سخت</option>
+                </select>
+            </div>
+
+            <div class="exam-list-info">
+                <span>آزمون‌های موجود</span>
+                <span id="exam-count">۸ آزمون</span>
+            </div>
+
+            <div class="exam-grid" id="exam-grid">
+
+                <article class="exam-card" data-category="web" data-difficulty="easy">
+                    <div class="card-top">
+                        <span class="card-icon html-icon">H</span>
+                        <span class="difficulty easy">آسان</span>
+                    </div>
+                    <h3>HTML و ساختار صفحات وب</h3>
+                    <p>با ساختار اصلی صفحات وب و تگ‌های HTML آشنا شو.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="html">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="web" data-difficulty="medium">
+                    <div class="card-top">
+                        <span class="card-icon css-icon">C</span>
+                        <span class="difficulty medium">متوسط</span>
+                    </div>
+                    <h3>CSS و زیباسازی سایت</h3>
+                    <p>دانشت را درباره طراحی و استایل صفحات وب بسنج.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="css">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="programming" data-difficulty="medium">
+                    <div class="card-top">
+                        <span class="card-icon js-icon">JS</span>
+                        <span class="difficulty medium">متوسط</span>
+                    </div>
+                    <h3>JavaScript و برنامه‌نویسی وب</h3>
+                    <p>با مفاهیم پایه جاوااسکریپت و تعامل در سایت آشنا شو.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="javascript">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="programming" data-difficulty="medium">
+                    <div class="card-top">
+                        <span class="card-icon python-icon">Py</span>
+                        <span class="difficulty medium">متوسط</span>
+                    </div>
+                    <h3>Python و مبانی برنامه‌نویسی</h3>
+                    <p>مفاهیم اولیه پایتون را در یک آزمون جذاب بررسی کن.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="python">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="programming" data-difficulty="hard">
+                    <div class="card-top">
+                        <span class="card-icon algorithm-icon">A</span>
+                        <span class="difficulty hard">سخت</span>
+                    </div>
+                    <h3>الگوریتم و تفکر منطقی</h3>
+                    <p>توانایی حل مسئله و تفکر مرحله‌ای خودت را تقویت کن.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="algorithm">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="graphic" data-difficulty="easy">
+                    <div class="card-top">
+                        <span class="card-icon graphic-icon">G</span>
+                        <span class="difficulty easy">آسان</span>
+                    </div>
+                    <h3>طراحی گرافیک و رنگ‌شناسی</h3>
+                    <p>دانشت را درباره رنگ‌ها و اصول طراحی گرافیکی بسنج.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="graphic">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="computer" data-difficulty="medium">
+                    <div class="card-top">
+                        <span class="card-icon computer-icon">PC</span>
+                        <span class="difficulty medium">متوسط</span>
+                    </div>
+                    <h3>سخت‌افزار و نرم‌افزار</h3>
+                    <p>با قطعات رایانه و دنیای نرم‌افزار بیشتر آشنا شو.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="computer">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+                <article class="exam-card" data-category="mind" data-difficulty="hard">
+                    <div class="card-top">
+                        <span class="card-icon logic-icon">?</span>
+                        <span class="difficulty hard">سخت</span>
+                    </div>
+                    <h3>هوش، دقت و حل معما</h3>
+                    <p>با معماهای جذاب، دقت و قدرت استدلال خودت را امتحان کن.</p>
+                    <div class="card-bottom">
+                        <span>۶ سؤال</span>
+                        <button class="exam-button" data-exam="logic">شروع آزمون ←</button>
+                    </div>
+                </article>
+
+            </div>
+
+            <div id="no-results" hidden>
+                <span>⌕</span>
+                <h3>آزمونی پیدا نشد!</h3>
+                <p>عبارت جست‌وجو یا فیلترها را تغییر بده.</p>
+            </div>
+        </section>
+
+        <section class="quiz-section" id="quiz-section" hidden>
+            <div class="quiz-container">
+                <div class="quiz-header">
+                    <div>
+                        <span class="quiz-label">FARDANA QUIZ</span>
+                        <h2 id="quiz-title">عنوان آزمون</h2>
+                    </div>
+                    <span id="question-number">سؤال ۱ از ۶</span>
+                </div>
+
+                <div class="progress-track">
+                    <div id="quiz-progress-bar"></div>
+                </div>
+
+                <div class="question-area">
+                    <h3 id="question-text"></h3>
+                    <div id="options-container" class="options-container"></div>
+                    <button id="next-button" class="primary-button" disabled>سؤال بعدی</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="result-section" id="result-section" hidden>
+            <div class="result-container">
+                <div class="result-icon">✦</div>
+                <span>نتیجه آزمون</span>
+                <h2>آفرین! تلاش تو ارزشمند است.</h2>
+                <p id="result-text"></p>
+                <button id="restart-button" class="primary-button">بازگشت به آزمون‌ها</button>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-logo">فردانا</div>
+        <p>یادگیری امروز، ساختن فردا.</p>
+        <span>© تمامی حقوق برای فردانا محفوظ است.</span>
+    </footer>
+
+</body>
+</html>

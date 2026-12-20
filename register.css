@@ -1,0 +1,454 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary: #3563C9;
+    --dark: #254A9E;
+    --light: #EDF3FF;
+    --accent: #19A7A1;
+    --text: #252F48;
+    --muted: #858FA5;
+    --border: #E1E9F7;
+    --white: #FFFFFF;
+}
+
+body {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    background: linear-gradient(135deg, #EDF3FF, #F7FAFF);
+    color: var(--text);
+    min-height: 100vh;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+button,
+input {
+    font-family: inherit;
+}
+
+.register-header {
+    width: 100%;
+    padding: 25px 8%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    font-size: 29px;
+    font-weight: 900;
+    color: var(--primary);
+    cursor: pointer;
+    display: inline-block;
+    transition: all .3s ease;
+    user-select: none;
+}
+
+.logo:hover {
+    color: var(--accent);
+    transform: translateY(-3px) scale(1.06);
+    text-shadow: 0 5px 15px rgba(53, 99, 201, 0.20);
+}
+
+.back-home {
+    color: var(--primary);
+    font-size: 14px;
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.back-home:hover {
+    color: var(--accent);
+}
+
+.register-container {
+    width: 88%;
+    max-width: 1150px;
+    margin: 35px auto 70px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 35px;
+    align-items: center;
+}
+
+.register-form {
+    background: var(--white);
+    padding: 40px;
+    border-radius: 22px;
+    box-shadow: 0 12px 40px rgba(53, 99, 201, 0.08);
+}
+
+.form-heading {
+    margin-bottom: 30px;
+}
+
+.form-tag {
+    display: inline-block;
+    background: var(--light);
+    color: var(--primary);
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.form-heading h1 {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.form-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.input-group {
+    margin-bottom: 19px;
+}
+
+.input-group label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    margin-bottom: 9px;
+    color: #343F5B;
+}
+
+.input-group input {
+    width: 100%;
+    height: 48px;
+    padding: 0 15px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    outline: none;
+    background: #FAFBFF;
+    font-size: 13px;
+    color: var(--text);
+    transition: 0.3s;
+}
+
+.input-group input:focus {
+    border-color: var(--primary);
+    background: var(--white);
+    box-shadow: 0 0 0 3px rgba(53, 99, 201, 0.10);
+}
+
+.input-group input::placeholder {
+    color: #AEB8CB;
+}
+
+.rules {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    margin: 22px 0;
+    flex-wrap: wrap;
+}
+
+.rules label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 11px;
+    color: #737F99;
+}
+
+.rules input {
+    accent-color: var(--primary);
+    cursor: pointer;
+}
+
+.rules a {
+    font-size: 11px;
+    color: var(--primary);
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.rules a:hover {
+    color: var(--accent);
+}
+
+.register-button {
+    width: 100%;
+    height: 52px;
+    border: none;
+    border-radius: 11px;
+    background: linear-gradient(135deg, var(--primary), var(--dark));
+    color: var(--white);
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 7px 18px rgba(53, 99, 201, 0.20);
+    transition: 0.3s;
+}
+
+.register-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 24px rgba(53, 99, 201, 0.30);
+}
+
+.register-button:disabled {
+    background: #B8C2D5;
+    cursor: not-allowed;
+    box-shadow: none;
+    transform: none;
+    opacity: 0.7;
+}
+
+.register-button:not(:disabled) {
+    background: linear-gradient(135deg, var(--primary), var(--dark));
+    cursor: pointer;
+}
+
+
+
+.login-link a {
+    color: var(--primary);
+    font-weight: 700;
+    transition: 0.3s;
+}
+
+.login-link a:hover {
+    color: var(--accent);
+}
+
+.membership-preview {
+    padding: 25px;
+}
+
+.preview-heading {
+    margin-bottom: 35px;
+}
+
+.preview-heading span {
+    display: inline-block;
+    color: var(--primary);
+    background: var(--light);
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.preview-heading h2 {
+    font-size: 27px;
+    font-weight: 900;
+    color: var(--dark);
+    margin-bottom: 12px;
+}
+
+.preview-heading p {
+    color: var(--muted);
+    font-size: 13px;
+    line-height: 2;
+}
+
+.membership-card {
+    width: 100%;
+    min-height: 250px;
+    padding: 27px;
+    border-radius: 22px;
+    color: var(--white);
+    background: linear-gradient(135deg, #3563C9, #2862B8, #19A7A1);
+    box-shadow: 0 18px 35px rgba(53, 99, 201, 0.25);
+    position: relative;
+    overflow: hidden;
+}
+
+.membership-card::before {
+    content: "";
+    position: absolute;
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.08);
+    top: -90px;
+    left: -60px;
+}
+
+.membership-card::after {
+    content: "";
+    position: absolute;
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.07);
+    bottom: -90px;
+    right: -40px;
+}
+
+.card-top,
+.card-user,
+.card-bottom {
+    position: relative;
+    z-index: 1;
+}
+
+.card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-top h2 {
+    font-family: 'Vazirmatn', Tahoma, sans-serif;
+    font-size: 24px;
+    font-weight: 900;
+}
+
+.card-top span {
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.85;
+}
+
+.card-user {
+    display: flex;
+    align-items: center;
+    gap: 17px;
+    margin: 38px 0;
+}
+
+.user-avatar {
+    width: 62px;
+    height: 62px;
+    flex-shrink: 0;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.2);
+    border: 2px solid rgba(255, 255, 255, 0.65);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+.user-information h3 {
+    font-size: 19px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.user-information p {
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.card-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.card-bottom span {
+    font-size: 11px;
+    font-weight: 600;
+    opacity: 0.8;
+}
+
+.card-bottom h4 {
+    margin-top: 7px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.card-logo {
+    font-size: 35px;
+    opacity: 0.8;
+}
+
+.preview-description {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 18px;
+    background: var(--white);
+    border-radius: 13px;
+    box-shadow: 0 5px 20px rgba(53, 99, 201, 0.05);
+}
+
+.preview-description span {
+    font-size: 25px;
+    color: var(--accent);
+}
+
+.preview-description p {
+    color: var(--muted);
+    font-size: 12px;
+    line-height: 2;
+}
+
+.error-message {
+    display: block;
+    color: #D94B55;
+    font-size: 11px;
+    margin-top: 6px;
+}
+
+@media (max-width: 850px) {
+    .register-container {
+        grid-template-columns: 1fr;
+        width: 92%;
+        gap: 20px;
+    }
+
+    .membership-preview {
+        padding: 15px;
+    }
+}
+
+@media (max-width: 500px) {
+    .register-header {
+        padding: 20px 5%;
+    }
+
+    .logo {
+        font-size: 23px;
+    }
+
+    .register-form {
+        padding: 25px 20px;
+    }
+
+    .form-heading h1 {
+        font-size: 23px;
+    }
+
+    .membership-card {
+        padding: 22px;
+    }
+
+    .card-top h2 {
+        font-size: 20px;
+    }
+
+    .preview-heading h2 {
+        font-size: 23px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        transition-duration: 0.01ms !important;
+        animation-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
